@@ -1,0 +1,6 @@
+# Ignorar a pasta de arquivos históricos
+.venv/
+archive/
+archive.zip
+power_bi_data_2018.csv
+
